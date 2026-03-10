@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>CryptoBoard</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pE76jPM6fM/0tGIK7bo7JzZ9Rq42F9mGnLPpQZOK6bzHh1rpb3Xz7i5mvFi7xsIJmQQ3Pr7a1tq6+60c6Uqc7A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+    <h2 class="logo"><i class="fas fa-gem"></i> CryptoBoard</h2>
+    <nav>
+        <ul>
+            <li class="active"><i class="fas fa-home"></i><span>Home</span></li>
+            <li><i class="fas fa-wallet"></i><span>Assets</span></li>
+            <li><i class="fas fa-chart-line"></i><span>Chart</span></li>
+            <li><i class="fas fa-headset"></i><span>Support</span></li>
+            <li><i class="fas fa-file-alt"></i><span>Reports</span></li>
+            <li><i class="fas fa-cog"></i><span>Settings</span></li>
+        </ul>
+    </nav>
+    <button class="guide"><i class="fas fa-book"></i> Guide</button>
+</aside>
+
+<main class="main">
+    <nav class="breadcrumb"><span>Dashboard</span> &gt; <span>Home</span></nav>
+    <h1>ASSETS <a href="#" class="more-assets">More Assets &rarr;</a></h1>
+
+
+    <div class="asset-cards">
+        <div class="asset gradient">
+            <div class="asset-header">
+                <h3>Bitcoin</h3>
+                <i class="fab fa-bitcoin"></i>
+            </div>
+            <p id="btc" class="price">$0</p>
+            <div class="asset-stats">
+                <div class="stat profit">Profit<br><span>+2.87%</span></div>
+                <div class="stat loss">Loss<br><span>-0.17%</span></div>
+                <div class="stat neutral">Neutral<br><span>2.70%</span></div>
+            </div>
+        </div>
+        <div class="asset">
+            <div class="asset-header">
+                <h3>Ethereum</h3>
+                <i class="fab fa-ethereum"></i>
+            </div>
+            <p id="eth" class="price">$0</p>
+            <div class="asset-stats">
+                <div class="stat profit">Profit<br><span>+2.87%</span></div>
+                <div class="stat loss">Loss<br><span>-0.17%</span></div>
+                <div class="stat neutral">Neutral<br><span>0.00%</span></div>
+            </div>
+        </div>
+        <div class="asset add">
+            <i class="fas fa-plus"></i> New Asset
+        </div>
+    </div>
+
+
+    <div class="activity">
+        <h2>Activity <a href="#" class="more-activity">More Activity &rarr;</a></h2>
+        <table>
+            <tr>
+                <th>Transactions</th>
+                <th>Amount</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Date</th>
+            </tr>
+            <tr>
+                <td><i class="fab fa-ethereum"></i> Ethereum Purchased</td>
+                <td>0.0154 ETH</td>
+                <td>$100</td>
+                <td class="pending">Pending</td>
+                <td>February 21, 2021</td>
+            </tr>
+            <tr>
+                <td><i class="fab fa-bitcoin"></i> Bitcoin Purchased</td>
+                <td>0.3 BTC</td>
+                <td>$140</td>
+                <td class="done">Done</td>
+                <td>February 14, 2021</td>
+            </tr>
+            <tr>
+                <td><i class="fab fa-bitcoin"></i> Bitcoin Purchased</td>
+                <td>0.025 BTC</td>
+                <td>$80.50</td>
+                <td class="done">Done</td>
+                <td>January 14, 2021</td>
+            </tr>
+        </table>
+    </div>
+</main>
+
+<aside class="profile">
+    <h3>Trader Profile</h3>
+    <div class="avatar" onclick="document.getElementById('avatarInput').click()">
+        <img id="avatar-img" src="avatar-placeholder.png" alt="User Avatar">
+        <input type="file" id="avatarInput" accept="image/*" style="display:none;" />
+    </div>
+    <p id="user">Han Ji Pyeong</p>
+    <a href="#" class="edit-profile">Edit Profile</a>
+    <div class="profile-info">
+        <div><strong>Account</strong></div>
+        <div>Date: March 4, 2026</div>
+        <div>Balance: $999</div>
+    </div>
+    <div class="profile-assets">
+        <strong>Assets</strong>
+        <div>Bitcoin: 23.5 BTC</div>
+        <div>Ethereum: 190.45 ETH</div>
+    </div>
+    <button class="trade"><i class="fas fa-exchange-alt"></i> Trade Now</button>
+    <a href="#" class="logout-link" onclick="logout()">Sign Out</a>
+</aside>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

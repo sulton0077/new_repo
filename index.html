@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CryptoBoard Login</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pE76jPM6fM/0tGIK7bo7JzZ9Rq42F9mGnLPpQZOK6bzHh1rpb3Xz7i5mvFi7xsIJmQQ3Pr7a1tq6+60c6Uqc7A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="login-body">
+
+<script>
+// redirect to dashboard if already logged in
+if (localStorage.getItem('user')) {
+    window.location = 'dashboard.html';
+}
+</script>
+
+<div class="login-container">
+    <div class="login-left">
+        <div class="login-card">
+            <h2>Please Fill out form to Register!</h2>
+            <label for="username">Username:</label>
+            <input id="username" placeholder="Enter username">
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="Enter password">
+            <button id="loginBtn">Login / SignUp</button>
+            <div class="icons-row">
+                <img src="img/Iconic.png" alt="icon" class="icon-img">
+                <img src="img/Vector.png" alt="icon" class="icon-img">
+                <img src="img/2.png" alt="icon" class="icon-img">
+            </div>
+        </div>
+    </div>
+    <div class="login-right">
+        <h1>CryptoBoard</h1>
+        <!-- main illustration from saved images -->
+        <img class="promo-img" src="img/Other 03.png" alt="Welcome Image">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
